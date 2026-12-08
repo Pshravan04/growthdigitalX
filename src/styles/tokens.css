@@ -1,0 +1,28 @@
+:root {
+  /* 60% Warm Alabaster White (matching reference) */
+  --bg-white: #faf7f5;
+  --bg-offwhite: #f4f0ed;
+  --surface-light: #ebe6e2;
+  --border-light: rgba(29, 29, 31, 0.1);
+
+  /* 30% Deep Charcoal Black */
+  --bg-black: #161618;
+  --bg-charcoal: #1e1e22;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --text-ink: #1d1d1f;
+  --text-muted: #5e5e63;
+  --text-on-dark: #faf7f5;
+  --text-muted-dark: #a8a8b0;
+
+  /* 10% Electric Cobalt Blue (matching reference orb) */
+  --blue: #0044e5;
+  --blue-hover: #0035b5;
+  --blue-bright: #2b6eff;
+  --blue-soft: rgba(0, 68, 229, 0.08);
+  --blue-glow: rgba(0, 68, 229, 0.28);
+
+  /* Typography — unified Plus Jakarta Sans from Hero */
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
